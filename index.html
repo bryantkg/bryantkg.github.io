@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kathleen (Katie) Bryant, PhD</title>
+    <meta name="description" content="Website of Dr. Katie Bryant, Behavioral Neuroscientist.”>
+
+    <!-- Classic Scholarly Font Pairing: Source Serif 4 + IBM Plex Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+                        sans: ['"IBM Plex Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        paper: '#FAF9F6',
+                        ink: '#1C1917',
+                        slateMuted: '#57534E',
+                        hairline: '#E7E5E4',
+                        oxford: '#1E3A5F',
+                        oxfordHover: '#152A45',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtle editorial link underline */
+        .prose-link {
+            color: #1E3A5F;
+            text-decoration: underline;
+            text-decoration-color: #CBD5E1;
+            text-underline-offset: 3px;
+            transition: text-decoration-color 0.15s ease, color 0.15s ease;
+        }
+        .prose-link:hover {
+            color: #152A45;
+            text-decoration-color: #1E3A5F;
+        }
+    </style>
+</head>
+<body class="bg-paper text-ink font-sans antialiased text-[15.5px] leading-[1.68] selection:bg-oxford selection:text-white">
+
+    <!-- Main Centered Editorial Container (~780px max width) -->
+    <div class="max-w-[780px] mx-auto px-5 sm:px-8">
+
+        <!-- =====================================================================
+             1. MINIMAL TOP HEADER
+        ====================================================================== -->
+        <header class="py-8 border-b border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <a href="#" class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-ink hover:text-oxford transition-colors">
+                Katie Bryant, PhD
+            </a>
+
+            <nav aria-label="Primary Navigation" class="flex flex-wrap items-center gap-5 sm:gap-6 text-sm text-slateMuted">
+                <a href="#research" class="hover:text-ink transition-colors">Research</a>
+                <a href="#news" class="hover:text-ink transition-colors">News</a>
+                <a href="#publications" class="hover:text-ink transition-colors">Publications</a>
+                <a href="https://drive.google.com/file/d/1ymGGoyH8zsCHjttml8KjVzLIYcYKJJoC/view?usp=sharing" class="px-3 py-1 border border-ink/25 rounded text-ink font-medium hover:border-oxford hover:text-oxford transition-colors">
+                    CV (PDF)
+                </a>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- =====================================================================
+                 3. RESEARCH INTERESTS (WITH MEDIA / GIF SLOTS)
+            ====================================================================== -->
+            <section id="research" class="py-10 sm:py-12 border-b border-hairline">
+                <h2 class="font-serif text-xl sm:text-2xl font-semibold text-ink mb-4">
+                    Research Interests
+                </h2>
+                <p class="text-ink/90 mb-8">
+                    My research interrogates the neural basis of decision-making and how it is altered in substance use disorder, with the long-term goal of designing novel interventions to address this critical need. The overarching goal of my independent research program is to understand the neural circuits and computations that drive decision-making deficits through use of my extensive training in behavioral, systems, and computational neuroscience. 
+                </p>
+
+                <div class="space-y-9">
+                    <!-- section 1 -->
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6 items-start">
+                        <div class="md:col-span-7 pl-4 border-l-2 border-oxford/60">
+                            <h3 class="font-serif text-lg font-medium text-ink">
+                                Neural computations of compulsive alcohol seeking
+                            </h3>
+                            <p class="text-sm sm:text-[15px] text-slateMuted mt-1.5">
+                                Compulsivity, defined as seeking despite adverse consequences, is among the most debilitating and challenging aspects of alcohol use disorder to treat. To study the neural computations that underlie compulsive alcohol seeking preclinically, I use novel and traditional behavioral assays in combination with cutting-edge circuit recording and interrogation techniques.  
+                            </p>
+                        </div>
+
+                        <!-- figure 1-->
+                        <figure style="margin: 0;">
+                            <div style="aspect-ratio: 16 / 10; border: 1px solid #dcd9d0; background: #f2f0ea; overflow: hidden;">
+                            <video
+                                src="https://github.com/bryantkg/bryantkg.github.io/blob/main/syllable31.mp4"
+                                autoplay
+                                loop
+                                muted
+                                playsinline
+                                style="width: 100%; height: 100%; object-fit: cover; display: block;"
+                            ></video>
+                            </div>
+                            <figcaption style="margin-top: 0.45rem; font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; line-height: 1.45; color: #5c5c5c;">
+                            adjhaskjdhakjsdh
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <!-- section 2 -->
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6 items-start pt-2">
+                        <!-- figure 2 -->
+                        <figure class="md:col-span-5 order-2 md:order-1">
+                            <div class="aspect-[16/10] w-full rounded overflow-hidden border border-hairline bg-stone-100">
+
+                            </div>
+                            <figcaption class="font-mono text-[11px] leading-snug text-slateMuted mt-1.5">
+                                kahkasjhdakjdh
+                            </figcaption>
+                        </figure>
+
+                        <div class="md:col-span-7 order-1 md:order-2 pl-4 border-l-2 border-oxford/60">
+                            <h3 class="font-serif text-lg font-medium text-ink">
+                                Interneuron microcircuit contributions to decision-making
+                            </h3>
+                            <p class="text-sm sm:text-[15px] text-slateMuted mt-1.5">
+                                While interneurons make up a smaller percentage of the neurons in cortex, they can have outsized role on moderating cortical activity. This project investigates the microcircuit contributions to decision-making and ensemble activity, with a focus on how excitatory and inhibitory synchrony can promote flexible decision-making.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- section 3 -->
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6 items-start pt-2">
+                        <div class="md:col-span-7 pl-4 border-l-2 border-oxford/60">
+                            <h3 class="font-serif text-lg font-medium text-ink">
+                                Using behavioral microstructure to enhance the translatability and richness of rodent research
+                            </h3>
+                            <p class="text-sm sm:text-[15px] text-slateMuted mt-1.5">
+                                Many behavioral projects are incredibly data rich, but these microstructure underlying behavior and decision-making are often overlooked. All of my projects incorporate behavioral strategy and microstructure as a core tenet of analysis, and enhance our collection of this data by adding multiple data recording modalities (e.g. audio, video) for all experiments.
+                            </p>
+                        </div>
+
+                        <!-- figure 3 -->
+                        <figure class="md:col-span-5">
+                            <div class="aspect-[16/10] w-full rounded overflow-hidden border border-hairline bg-stone-900">
+
+                            </div>
+                            <figcaption class="font-mono text-[11px] leading-snug text-slateMuted mt-1.5">
+                                sdjhaskjhdr
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================================================
+                 4. NEWS & UPDATES
+            ====================================================================== -->
+            <section id="news" class="py-10 sm:py-12 border-b border-hairline">
+                <h2 class="font-serif text-xl sm:text-2xl font-semibold text-ink mb-5">
+                    News and Announcements
+                </h2>
+
+                <ul class="space-y-3 text-sm sm:text-[15px]">
+                    <li class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                        <span class="font-mono text-xs text-slateMuted w-20 shrink-0">Nov 2026</span>
+                        <span>Presented my work on the role of parvalbumin interneurons in impulsive choice at <em>Neuroscience 2026 (SfN)</em> in Washington D.C. as a Neuroscience Scholar Program fellow.</span>
+                    </li>
+                    <li class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                        <span class="font-mono text-xs text-slateMuted w-20 shrink-0">Aug 2026</span>
+                        <span>Selected as a travel awardee for the <em>American College of Neuropsychopharmacology</em> meeting in January 2027.</span>
+                    </li>
+                    <li class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+                        <span class="font-mono text-xs text-slateMuted w-20 shrink-0">July 2026</span>
+                        <span>Was awarded my first renewal of my NIH Loan Repayment Program (LRP) award.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- =====================================================================
+                 5. PUBLICATIONS
+            ====================================================================== -->
+            <section id="publications" class="py-10 sm:py-12 border-b border-hairline">
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-3 mb-6">
+                    <div>
+                        <h2 class="font-serif text-xl sm:text-2xl font-semibold text-ink">
+                            Selected Publications
+                        </h2>
+                        <p class="text-xs text-slateMuted mt-1">
+                            Full list on <a href="https://scholar.google.com/citations?user=vsF7r-MAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="prose-link">Google Scholar</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bibliography List -->
+                <div class="divide-y divide-hairline">
+
+                    <article class="pub-entry py-5 first:pt-0" data-tags="first preprint">
+                        <h3 class="font-serif text-[17px] font-medium text-ink leading-snug">
+                            Acute alcohol in prefrontal cortex is characterized by enhanced inhibition that transitions to excitation.
+                        </h3>
+                        <p class="text-sm text-ink/85 mt-1">
+                            <strong class="font-semibold text-ink">Bryant, K.G.</strong>, Swygart, D., Yin, Y., Bauer, M.R., Morningstar, M.D., Timme, N.M., Barnett, W.H., McGonigle, C.E., Engleman, E.A., Sheets, P.L., &amp; Lapish, C.C.
+                        </p>
+                        <p class="text-sm italic text-slateMuted mt-0.5">
+                            iScience (2025). doi: 10.1016/j.isci.2025.112920
+                        </p>
+                        <div class="mt-2 flex flex-wrap items-center gap-3 font-mono text-xs text-oxford">
+                            <a href="https://www.cell.com/action/showPdf?pii=S2589-0042%2825%2901181-2" onclick="notifyLink('PDF'); return false;" class="hover:underline">[PDF]</a>
+                        </div>
+                    </article>
+
+                    <article class="pub-entry py-5" data-tags="first">
+                        <h3 class="font-serif text-[17px] font-medium text-ink leading-snug">
+                            Positive Correlation between measures of habitual responding and motivated responding in mice.
+                        </h3>
+                        <p class="text-sm text-ink/85 mt-1">
+                            <strong class="font-semibold text-ink">Bryant, K.G.</strong>&amp; Barker, J.M.
+                        </p>
+                        <p class="text-sm italic text-slateMuted mt-0.5">
+                            Journal of the Experimental Analysis of Behavior, 121(1), 74–87, (2024). doi: 10.1002/jeab.895
+                        </p>
+                        <div class="mt-2 flex flex-wrap items-center gap-3 font-mono text-xs text-oxford">
+                            <a href="https://onlinelibrary.wiley.com/doi/epdf/10.1002/jeab.895" onclick="notifyLink('PDF'); return false;" class="hover:underline">[PDF]</a>
+                        </div>
+                    </article>
+
+                    <article class="pub-entry py-5" data-tags="coauthor">
+                        <h3 class="font-serif text-[17px] font-medium text-ink leading-snug">
+                            A history of low-dose ethanol shifts the role of ventral hippocampus during reward seeking in male mice.
+                        </h3>
+                        <p class="text-sm text-ink/85 mt-1">
+                            <strong class="font-semibold text-ink">Bryant, K.G.</strong>, Nothem, M.A., Buck, L.A., Singh, B., Amin, S., Curran-alfaro, C.M.,  &amp; Barker, J.M.
+                        </p>
+                        <p class="text-sm italic text-slateMuted mt-0.5">
+                            eNeuro, 10(5), (2023). doi: 10.1523/ENEURO.0087-23.2023
+                        </p>
+                        <div class="mt-2 flex flex-wrap items-center gap-3 font-mono text-xs text-oxford">
+                            <a href="https://www.eneuro.org/content/eneuro/10/5/ENEURO.0087-23.2023.full.pdf" onclick="notifyLink('PDF'); return false;" class="hover:underline">[PDF]</a>
+                        </div>
+                    </article>
+
+                    <article class="pub-entry py-5" data-tags="first">
+                        <h3 class="font-serif text-[17px] font-medium text-ink leading-snug">
+                            Arbitration of approach-avoidance conflict by ventral hippocampus.
+                        </h3>
+                        <p class="text-sm text-ink/85 mt-1">
+                            <strong class="font-semibold text-ink">Bryant, K.G.</strong> &amp; Barker, J.M.
+                        </p>
+                        <p class="text-sm italic text-slateMuted mt-0.5">
+                            Frontiers in Neuroscience, (2020). doi: 10.3389/fnins.2020.615337
+                        </p>
+                        <div class="mt-2 flex flex-wrap items-center gap-3 font-mono text-xs text-oxford">
+                            <a href="https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2020.615337/full" onclick="notifyLink('PDF'); return false;" class="hover:underline">[PDF]</a>
+                        </div>
+                    </article>
+            </section>
+
+            <!-- =====================================================================
+                 6. STANDALONE CV DOWNLOAD & FOOTER
+            ====================================================================== -->
+            <footer class="py-10 sm:py-12">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+                    <div>
+                        <p class="text-sm text-ink font-medium">
+                            Link to CV:
+                        </p>
+                        <p class="text-xs text-slateMuted mt-0.5">
+                            Updated Dec 2026 &middot; Email: katbrya at iu dot edu
+                        </p>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1ymGGoyH8zsCHjttml8KjVzLIYcYKJJoC/view?usp=drive_link" class="inline-flex items-center justify-center px-5 py-2.5 bg-oxford text-white text-sm font-medium rounded hover:bg-oxfordHover transition-colors shrink-0">
+                        Access Curriculum Vitae (CV)
+                    </a>
+                </div>
+
+                <div class="mt-10 pt-6 border-t border-hairline flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-slateMuted">
+                    <span>&copy; 2026 Kathleen Bryant</span>
+                    <span>Department of Anatomy, Cell Biology, &amp; Physiology, Indiana University School of Medicine</span>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+</body>
+</html>
